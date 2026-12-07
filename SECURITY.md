@@ -1,6 +1,6 @@
 # Security and privacy notice
 
-This is a research prototype for fictional or public, non-sensitive data only. Do not use real patient records, private credentials, clinical diagnoses, treatment decisions or emergencies. Outputs and citations can be wrong. No HIPAA or other legal compliance is claimed.
+Medbench is being built toward real-world research and medical data workflows, but the current research prototype is not ready for sensitive health data. For now, use only public or synthetic, non-sensitive data. Do not use identifiable patient records, confidential data, private credentials, clinical diagnoses, treatment decisions or emergencies. Models can make mistakes; outputs and citations must be checked. No HIPAA or other legal compliance is claimed.
 
 The standalone `MedWorkbench_Kaggle.ipynb` does not start a tunnel. The separate `MedWorkbench_Remote_Model.ipynb` contains an **opt-in experimental public tunnel** for a local harness. Quick Tunnels create an internet-facing endpoint; the bearer key and local password are not production-grade identity, isolation, auditing or privacy controls. Context sent to the model passes through the tunnel provider and GPU host. Local files, chats and backups are unencrypted. Review provider rules and stop if use is blocked; a working connection does not establish permission.
 

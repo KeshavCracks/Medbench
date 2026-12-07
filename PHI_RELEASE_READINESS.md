@@ -1,6 +1,6 @@
 # Real health-data release: readiness and decision gates
 
-**Status: NOT READY.** This document is a plan, not a compliance statement, legal opinion, risk assessment or certification. The current Kaggle/Quick Tunnel prototype must only process fictional or public data. No authority, deployment, paid service or vendor account has been created as part of this work. Reassess provider terms, service scope, costs and law at deployment time with qualified counsel and security specialists.
+**Status: NOT READY.** Medbench is being built toward real-world medical and research data use, but this document is a plan, not a compliance statement, legal opinion, risk assessment or certification. Until the necessary safeguards and permissions are in place, the current Kaggle/Quick Tunnel prototype must only process public or synthetic, non-sensitive data. No authority, deployment, paid service or vendor account has been created as part of this work. Reassess provider terms, service scope, costs and law at deployment time with qualified counsel and security specialists.
 
 ## Non-negotiable architecture decision
 

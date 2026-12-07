@@ -12,19 +12,19 @@
 </div>
 
 > [!CAUTION]
-> **Research prototype—not a medical device.** Use only public or fictional, non-sensitive data. Do **not** use Medbench for patient data, diagnosis, treatment, clinical decisions or emergencies. Model output, citations and transcripts may be wrong. Local files, chats and backups are **unencrypted**.
+> **Built toward real-world research. Not yet ready for sensitive health data.** Medbench is a research prototype, not a medical device. For now, use public or synthetic, non-sensitive data—never identifiable patient records or confidential data. Do not use it for diagnosis, treatment, clinical decisions or emergencies. AI models can make mistakes: verify outputs, citations and transcripts. Local files, chats and backups are **unencrypted**.
 
 ## ◈ Why Medbench?
 
-Working with a medical AI model shouldn't require your computer to have an expensive GPU. Medbench separates the interface from inference: a browser or terminal runs on your machine, while a compatible model can run on a remote GPU. Bring a fictional document, explore a question, and review proposed tool actions before they execute.
+Working with a medical AI model shouldn't require your computer to have an expensive GPU. Medbench separates the interface from inference: a browser or terminal runs on your machine, while a compatible model can run on a remote GPU. Bring research context, explore a question, and review proposed tool actions before they execute. The goal is to support real-world research and medical data workflows as appropriate security, privacy and validation safeguards are developed; those safeguards are not yet in place.
 
 This is an experimental, single-user harness—not a fully autonomous researcher, a production health-data platform, or a claim of clinical accuracy. **A remote GPU and a connection permitted by your provider are still required.** GPU availability and cost depend on the host.
 
 ## ▶ Take a look
 
-[![Watch the Medbench trailer](docs/trailer-poster.png)](docs/medbench-trailer.mp4)
+https://github.com/user-attachments/assets/72a89ab6-f90c-415b-8ad8-471b0a7c95e6
 
-*Click to open the 50-second trailer. Interface interactions are illustrated; the product screenshot uses a simulated model and fictional data.*
+*50-second trailer with music. If the player does not load, [open or download the original trailer](docs/medbench-trailer.mp4). Interface interactions are illustrated; the product screenshot uses a simulated model and fictional data.*
 
 <details>
 <summary><strong>See the real web workspace in simulated mode</strong></summary>
@@ -37,7 +37,7 @@ This is an experimental, single-user harness—not a fully autonomous researcher
 | | Capability | What to expect |
 |---|---|---|
 | **01** | **Work in your flow** | A browser workspace, an interactive terminal, or a plain-terminal fallback. |
-| **02** | **Bring context** | Attach public/fictional PDF, text, image or audio input, subject to profile limits. PDF extraction is text-only; there is no OCR. Audio uses separate experimental local transcription on GGUF profiles. |
+| **02** | **Bring context** | Attach PDF, text, image or audio input, subject to profile limits. For the current prototype, use only public or synthetic, non-sensitive content. PDF extraction is text-only; there is no OCR. Audio uses separate experimental local transcription on GGUF profiles. |
 | **03** | **Explore literature** | Optionally approve an exact public PubMed query. Retrieved sources and citations require human checking. |
 | **04** | **Keep artifacts** | Read and propose small workspace text files; inspect the complete proposed write before approval. Saved chats and manual backups are unencrypted. |
 | **05** | **Connect trusted tools** | Optional local MCP stdio servers with explicit allowlists and approval. MCP processes are **not sandboxed** and may act on startup. |
@@ -47,12 +47,14 @@ Session approval is **off by default**. The workspace-write scope covers **all w
 
 ## ◇ Good research uses
 
-- Explore and summarize a **fictional study** or an openly licensed paper, then check the original.
-- Turn a public research question into an explicitly approved PubMed search, and review the source material yourself.
-- Prototype a document-review workflow or a trusted local tool integration with **synthetic data**.
+Medbench is being built toward useful real-world research workflows, including working with medical documents and literature. Today, you can explore these workflows safely with public or synthetic, non-sensitive material:
+
+- Explore and summarize an openly licensed paper or a synthetic study, then check the original.
+- Turn a research question into an explicitly approved PubMed search, and review the source material yourself.
+- Prototype a document-review workflow or a trusted local tool integration using synthetic test data.
 - Learn how a local approval-driven interface can coordinate a remote model, without assuming the model will choose tools reliably.
 
-These are exploration workflows—not validated clinical use cases. Never rely on generated citations or extracted text without checking them.
+These are exploration workflows—not validated clinical use cases. Models can make mistakes; always check generated citations, claims and extracted text.
 
 ## ⌘ Try it locally
 
@@ -99,14 +101,14 @@ The repository also includes experimental self-contained notebooks: [`MedWorkben
 
 ## ⛨ Safety & privacy
 
-- **No PHI or clinical use.** No HIPAA or other regulatory compliance is claimed; no clinical validation has been completed.
+- **Not yet safe for PHI or clinical use.** Supporting real-world data is a goal, not a current security or compliance claim. Do not upload identifiable patient records or other confidential data. No HIPAA or other regulatory compliance is claimed; no clinical validation has been completed.
 - **Your data travels.** Prompts and selected context are sent to the model host and any network intermediary. Optional PubMed queries go to NCBI.
 - **Your local data is not encrypted.** Chats, attachments, artifacts and backups can persist; protect and delete them yourself. Use one client at a time.
 - **Approvals are not a sandbox.** Trusted MCP servers run with your operating-system permissions and can act during startup, even before individual tool approval. Timeouts do not prove no action occurred.
 - **Check the source.** Document extraction may be incomplete; OCR is absent. Sources, model statements and transcripts can be incorrect or fabricated.
 - **Review provider and model terms.** Model weights are not included and may have their own licenses and access requirements. A successful experiment does not establish provider permission.
 
-Read [SECURITY.md](SECURITY.md) and [PHI_RELEASE_READINESS.md](PHI_RELEASE_READINESS.md) before considering any future real-data deployment.
+Read [SECURITY.md](SECURITY.md) and [PHI_RELEASE_READINESS.md](PHI_RELEASE_READINESS.md) for the gaps and decision gates before any future deployment involving sensitive real-world data.
 
 ## ◉ What has actually been tested?
 
