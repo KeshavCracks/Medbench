@@ -1,0 +1,2 @@
+# Optional richer terminal interface; the plain-text client needs no extra package.
+textual>=7.5,<8

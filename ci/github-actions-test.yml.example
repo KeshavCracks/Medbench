@@ -1,0 +1,31 @@
+name: Synthetic-data tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  unit-and-terminal:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.11', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install test and optional MCP dependencies
+        run: python -m pip install -r requirements.txt -r requirements-mcp.txt -r requirements-tui.txt pytest nbformat httpx ipywidgets
+      - name: Check dependencies
+        run: python -m pip check
+      - name: Run synthetic unit tests
+        run: python -m pytest -q
+      - name: Run terminal integration with fake model
+        run: python tests/terminal_integration.py
+      - name: Run local MCP integration with fake model
+        run: python tests/mcp_terminal_integration.py
+      - name: Run session-approval integration with fake model
+        run: python tests/terminal_session_approvals.py

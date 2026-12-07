@@ -1,0 +1,79 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (Fictional Study \055 Demonstration Only)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 5 0 R
+>>
+>>
+/MediaBox [ 0.0 0.0 612 792 ]
+/Parent 2 0 R
+/Contents 6 0 R
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+6 0 obj
+<<
+/Length 612
+>>
+stream
+BT /F1 14 Tf 52 740 Td 18 TL
+(FICTIONAL STUDY - FOR DEMONSTRATION ONLY) Tj T*
+() Tj T*
+(Title: Fictional asthma self-management research note) Tj T*
+(Participants: 42 fictional adults) Tj T*
+(Design: An invented example, not a real clinical trial.) Tj T*
+(Intervention: A fictional educational reminder.) Tj T*
+(Outcome: No effectiveness or safety results were recorded.) Tj T*
+(Limitations: No real patient data; not evidence of treatment benefit.) Tj T*
+() Tj T*
+(Exercise: identify the count, summarise what is and is not known,) Tj T*
+(and distinguish this fictional note from real PubMed articles.) Tj T*
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000103 00000 n 
+0000000162 00000 n 
+0000000211 00000 n 
+0000000343 00000 n 
+0000000413 00000 n 
+trailer
+<<
+/Size 7
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+1076
+%%EOF

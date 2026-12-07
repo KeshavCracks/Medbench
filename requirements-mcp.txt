@@ -1,0 +1,2 @@
+# Optional local MCP stdio support; not required for the remote Kaggle model.
+mcp>=1.12,<2

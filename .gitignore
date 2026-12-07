@@ -1,0 +1,25 @@
+# Local build/test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+.env.*
+*.log
+*.pem
+*.key
+# Do not commit runtime uploads or medical records.
+uploads/
+workspace-data/
+
+# Credentials, private configuration, generated workspace backups and model weights.
+.kaggle/
+credentials.json
+mcp-example.json
+*.gguf
+*.safetensors
+*.zip
+*.sqlite
+*.sqlite3
